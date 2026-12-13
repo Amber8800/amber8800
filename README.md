@@ -1,42 +1,40 @@
 ## 기술 스택
 
-| 분야 | 기술 |
-| :-- | :-- |
-| **머신러닝 · 딥러닝** | <img src="assets/stack/python.svg" alt="Python" height="24"> <img src="assets/stack/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" height="24"> <img src="assets/stack/xgboost.svg" alt="XGBoost" height="24"> <img src="assets/stack/numpy.svg" alt="NumPy" height="24"> <img src="assets/stack/pandas.svg" alt="pandas" height="24"> |
-| **LLM · 백엔드** | <img src="assets/stack/langchain.svg" alt="LangChain" height="24"> <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24"> <img src="assets/stack/fastapi.svg" alt="FastAPI" height="24"> <img src="assets/stack/django.svg" alt="Django" height="24"> |
-| **검색 · 데이터베이스** | <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch" height="24"> <img src="assets/stack/pgvector.svg" alt="PostgreSQL · pgvector" height="24"> <img src="assets/stack/sql.svg" alt="SQL" height="24"> <img src="assets/stack/mysql.svg" alt="MySQL" height="24"> |
-| **웹 · 데이터 수집** | <img src="assets/stack/html.svg" alt="HTML" height="24"> <img src="assets/stack/css.svg" alt="CSS" height="24"> <img src="assets/stack/beautiful-soup.svg" alt="Beautiful Soup" height="24"> <img src="assets/stack/selenium.svg" alt="Selenium" height="24"> |
-| **배포 · 협업** | <img src="assets/stack/docker.svg" alt="Docker" height="24"> <img src="assets/stack/aws.svg" alt="AWS" height="24"> <img src="assets/stack/nginx.svg" alt="Nginx" height="24"> <img src="assets/stack/linux.svg" alt="Linux" height="24"> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="24"> <img src="assets/stack/git.svg" alt="Git" height="24"> |
+<img src="assets/stack/python.svg" alt="Python" height="24"> <img src="assets/stack/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" height="24"> <img src="assets/stack/pandas.svg" alt="pandas" height="24">
+
+<img src="assets/stack/langchain.svg" alt="LangChain" height="24"> <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24"> <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch" height="24"> <code>RAG</code>
+
+<img src="assets/stack/docker.svg" alt="Docker" height="24"> <img src="assets/stack/aws.svg" alt="AWS" height="24"> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="24">
 
 ## 협업 프로젝트
 
-### [창업ON](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-3Team) · 창업 지원 AI
+### [VISHUE](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-2TEAM) · 피부 분석·AR 시착
 
-창업 정책과 세무 질문에 답하고 사업계획서 작성을 돕는 서비스입니다.
+사진으로 피부 고민을 확인하고, 맞는 화장품을 추천받거나 색조 제품을 AR로 시착하는 앱입니다.
 
-**맡은 일:** RAG 검색 비교·평가, 사업계획서 PDF 출력, AWS 배포
+**맡은 일:** 온디바이스 피부 분석 모델을 학습하고, 색상 노출·장바구니 기록으로 추천 모델을 학습하는 파이프라인을 구축했습니다. AR 시착 UI도 설계했습니다.
 
+<p>
+  <img src="assets/vishue/home.webp" alt="VISHUE 홈" height="230">
+  <img src="assets/vishue/skin-report.webp" alt="피부 분석 리포트" height="230">
+  <img src="assets/vishue/product-discovery.webp" alt="화장품 탐색" height="230">
+  <img src="assets/vishue/ar-makeup.webp" alt="AR 립 컬러 미리보기" height="230">
+</p>
 
-<img src="https://raw.githubusercontent.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-3Team/main/Docs/data/gifs/3_%EC%84%B8%EB%AC%B4%EC%96%B4%EC%8B%9C%EC%8A%A4%ED%84%B4%ED%8A%B8.gif" width="640" alt="창업ON 세무 어시스턴트 시연: 창업 세액감면 질문에 답변하고 참고 자료를 보여주는 화면">
+### [창업ON](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-3Team) · 창업 정책·세무 AI
 
-<sub>창업ON 팀 시연 · 질문부터 답변과 근거 자료 확인까지</sub>
+흩어진 지원 공고와 세법을 찾아 근거와 함께 답하는 창업 지원 서비스입니다.
 
-### [VISHUE](https://github.com/gyuniverse-hq/SKN34-Final-Project) · 피부 분석과 화장품 추천
+**맡은 일:** LangGraph로 챗봇을 구현하고 AWS에 배포했습니다. 검색 단계의 캐시를 적용해 동일한 세금 질문 평가 세트에서 평균 응답 시간을 17.69초에서 12.46초로 줄였습니다.
 
-피부 이미지 분석 결과를 바탕으로 화장품을 추천하는 서비스입니다.
+### [두잎 (Doeep)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-6Team) · 정기후원자 이탈 예측
 
-**맡은 일:** 피부 이미지 분류 모델 학습, 동일한 데이터 분할에서 손실 함수와 최적화 방법 비교
+기부자 설문을 바탕으로 이탈 위험이 높은 후원자를 찾는 서비스입니다.
 
+**맡은 일:** PM으로 팀 협업을 이끌고, 이탈 예측 모델을 비교·선정해 모델 비교 화면을 구현했습니다.
 
-### [Doeep](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-6Team) · 정기후원자 이탈 예측
+## 개인 프로젝트
 
-후원 이력이 있는 사람의 이탈 위험을 예측하는 대시보드입니다.
+### [AmberTrail](https://github.com/Amber8800/AmberTrail) · VS Code 확장
 
-**맡은 일:** 팀 PM, XGBoost 모델을 후원자 데이터 일괄 예측 기능에 연동
-
-
-## 개인 프로젝트 · AmberTrail
-
-에이전트와 작업하다 보면 커밋 사이의 변경이 묻힐 때가 있어, 디스크에 저장된 상태를 작업 타임라인으로 남기는 VS Code 확장을 만들었습니다. 기록을 훑어보고 파일 변경을 비교하거나 필요한 시점으로 복원할 수 있습니다.
-
-[저장소](https://github.com/Amber8800/AmberTrail) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=amber8800.dev-snapshot)
+에이전트와 작업할 때 커밋 사이에 놓치기 쉬운 변경을 기록하고, 파일을 비교·복원할 수 있게 만들었습니다. [Marketplace](https://marketplace.visualstudio.com/items?itemName=amber8800.dev-snapshot)
