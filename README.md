@@ -2,9 +2,11 @@
 
 | 분야 | 기술 |
 | :-- | :-- |
-| **머신러닝 · 딥러닝** | <img src="assets/stack/python.svg" alt="Python" height="24"> <img src="assets/stack/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" height="24"> <img src="assets/stack/pandas.svg" alt="pandas" height="24"> |
-| **LLM · 검색** | <img src="assets/stack/langchain.svg" alt="LangChain" height="24"> <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24"> <img src="assets/stack/rag.svg" alt="RAG" height="24"> <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch" height="24"> |
-| **배포 · 협업** | <img src="assets/stack/docker.svg" alt="Docker" height="24"> <img src="assets/stack/aws.svg" alt="AWS" height="24"> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="24"> |
+| **머신러닝 · 딥러닝** | <img src="assets/stack/python.svg" alt="Python" height="24"> <img src="assets/stack/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" height="24"> <img src="assets/stack/xgboost.svg" alt="XGBoost" height="24"> <img src="assets/stack/numpy.svg" alt="NumPy" height="24"> <img src="assets/stack/pandas.svg" alt="pandas" height="24"> |
+| **LLM · 백엔드** | <img src="assets/stack/langchain.svg" alt="LangChain" height="24"> <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24"> <img src="assets/stack/fastapi.svg" alt="FastAPI" height="24"> <img src="assets/stack/rag.svg" alt="RAG" height="24"> |
+| **검색 · 데이터베이스** | <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch" height="24"> <img src="assets/stack/pgvector.svg" alt="PostgreSQL · pgvector" height="24"> <img src="assets/stack/sql.svg" alt="SQL" height="24"> <img src="assets/stack/mysql.svg" alt="MySQL" height="24"> |
+| **웹 · 데이터 수집** | <img src="assets/stack/html.svg" alt="HTML" height="24"> <img src="assets/stack/css.svg" alt="CSS" height="24"> <img src="assets/stack/beautiful-soup.svg" alt="Beautiful Soup" height="24"> <img src="assets/stack/selenium.svg" alt="Selenium" height="24"> |
+| **배포 · 협업** | <img src="assets/stack/docker.svg" alt="Docker" height="24"> <img src="assets/stack/aws.svg" alt="AWS" height="24"> <img src="assets/stack/nginx.svg" alt="Nginx" height="24"> <img src="assets/stack/linux.svg" alt="Linux" height="24"> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="24"> <img src="assets/stack/git.svg" alt="Git" height="24"> |
 
 ## 협업 프로젝트
 
