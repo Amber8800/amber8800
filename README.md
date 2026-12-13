@@ -12,6 +12,11 @@
 
 [Amber Portfolio](https://portfolio.amber8800.workers.dev/)
 
+<p>
+  <a href="https://portfolio.amber8800.workers.dev/"><img src="assets/portfolio/bridge.webp" alt="Amber Portfolio 함교의 프로젝트 선택 화면" width="360"></a>
+  <a href="https://portfolio.amber8800.workers.dev/projects/vishue/"><img src="assets/portfolio/vishue.webp" alt="Amber Portfolio의 VISHUE 프로젝트 상세 첫 화면" width="360"></a>
+</p>
+
 ## 협업 프로젝트
 
 ### [VISHUE](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-2TEAM) · 피부 분석·AR 시착
