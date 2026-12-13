@@ -31,6 +31,11 @@
 
 **구현 내용:** LangGraph로 정책·세무 챗봇을 구현하고 AWS에 배포했습니다. 검색 쿼리와 근거 문서를 캐싱해 동일한 세금 질문 평가 세트에서 평균 응답 시간을 17.69초에서 12.46초로 줄였습니다.
 
+<p>
+  <img src="assets/changup-on/tax-assistant.webp" alt="창업ON 세무 AI의 질문과 답변 화면" width="360">
+  <img src="assets/changup-on/plan-review.webp" alt="창업ON 사업계획서 초안 평가 화면" width="360">
+</p>
+
 ### [두잎 (Doeep)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-6Team) · 정기후원자 이탈 예측
 
 기부자 설문을 바탕으로 이탈 위험이 높은 후원자를 찾는 서비스입니다.
@@ -38,6 +43,11 @@
 **담당:** 팀 PM · 이탈 예측 모델 개발
 
 **구현 내용:** 이탈 예측 모델을 비교해 XGBoost를 선정하고, 실험 결과를 비교할 수 있는 모델 히스토리 화면을 구현했습니다.
+
+<p>
+  <img src="assets/doeep/donor-stats.webp" alt="두잎 통계 대시보드의 고용 상태별 이탈률" width="360">
+  <img src="assets/doeep/model-history.webp" alt="두잎 모델 히스토리의 분류 모델 테스트 정확도 비교 화면" width="360">
+</p>
 
 ## 개인 프로젝트
 
