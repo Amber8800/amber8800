@@ -1,10 +1,10 @@
 ## 기술 스택
 
-<img src="assets/stack/python.svg" alt="Python" height="24"> <img src="assets/stack/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" height="24"> <img src="assets/stack/pandas.svg" alt="pandas" height="24">
-
-<img src="assets/stack/langchain.svg" alt="LangChain" height="24"> <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24"> <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch" height="24"> <code>RAG</code>
-
-<img src="assets/stack/docker.svg" alt="Docker" height="24"> <img src="assets/stack/aws.svg" alt="AWS" height="24"> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="24">
+| 분야 | 기술 |
+| :-- | :-- |
+| **머신러닝 · 딥러닝** | <img src="assets/stack/python.svg" alt="Python" height="24"> <img src="assets/stack/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" height="24"> <img src="assets/stack/pandas.svg" alt="pandas" height="24"> |
+| **LLM · 검색** | <img src="assets/stack/langchain.svg" alt="LangChain" height="24"> <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24"> <img src="assets/stack/rag.svg" alt="RAG" height="24"> <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch" height="24"> |
+| **배포 · 협업** | <img src="assets/stack/docker.svg" alt="Docker" height="24"> <img src="assets/stack/aws.svg" alt="AWS" height="24"> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="24"> |
 
 ## 협업 프로젝트
 
